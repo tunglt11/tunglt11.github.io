@@ -1,0 +1,323 @@
+/* ViMart on the Khang Thị homepage */
+.navbar .getstarted.vimart-link {
+  background: #006449;
+  font-weight: 700;
+}
+
+.navbar .getstarted.vimart-link:is(:hover, :focus-visible) {
+  background: #073e32;
+}
+
+#vimart {
+  --green: #006449;
+  --ink: #073e32;
+  margin-top: 72px; /* Fixed header */
+  padding: 0;
+  color: var(--ink);
+  border-bottom: 1px solid #e8eee9;
+}
+
+.vimart-hero {
+  position: relative;
+  background: linear-gradient(115deg, #fffcf6, #f1f8ee 58%);
+}
+
+.vimart-copy {
+  width: 49%;
+  padding: clamp(54px, 5.4vw, 90px) 0;
+}
+
+.vimart-launch {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+  color: #bc490f;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.vimart-launch i {
+  font-size: 22px;
+  color: #eb5d1e;
+}
+
+#vimart-title {
+  font: 700 clamp(26px, 2.45vw, 38px)/1.25 "Open Sans", sans-serif;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+#vimart-title span {
+  display: block;
+  margin: 0 0 16px -0.04em;
+  color: var(--green);
+  font: 700 clamp(80px, 7.6vw, 116px)/1 "Raleway", sans-serif;
+  letter-spacing: -0.035em;
+}
+
+.vimart-intro {
+  max-width: 29em;
+  margin: 18px 6% 28px 0;
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.7;
+  color: #455d55;
+  text-wrap: balance;
+}
+
+.vimart-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.vimart-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 12px 22px;
+  border-radius: 28px;
+  border: 1px solid var(--green);
+  color: var(--green);
+  font-weight: 700;
+  transition: background-color .2s, color .2s;
+}
+
+.vimart-actions a:first-child {
+  background: var(--green);
+  color: white;
+  box-shadow: 0 6px 16px #00644924;
+}
+
+.vimart-actions a:is(:hover, :focus-visible) {
+  background: var(--ink);
+  color: white;
+}
+
+.vimart-trial {
+  margin: 18px 0 0;
+  color: #50675e;
+  font-size: 14px;
+}
+
+.vimart-trial i {
+  color: var(--green);
+  margin-right: 4px;
+}
+
+.vimart-photo {
+  position: absolute;
+  inset: 0 0 0 51%;
+  margin: 0;
+}
+
+.vimart-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 44% 52%;
+  border-bottom-left-radius: 34% 50%;
+  box-shadow: -14px 0 #d6ebd8;
+}
+
+.vimart-photo figcaption,
+.vimart-features li {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-size: 15px;
+  color: #50675e;
+}
+
+.vimart-photo figcaption {
+  position: absolute;
+  left: 2%;
+  bottom: 9%;
+  padding: 16px 22px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px #12332326;
+}
+
+#vimart strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.vimart-photo i,
+.vimart-features i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 54px;
+  height: 54px;
+  font-size: 26px;
+  color: var(--green);
+  background: #ebf7ef;
+  border-radius: 50%;
+}
+
+.vimart-photo i {
+  background: var(--green);
+  color: white;
+  border-radius: 12px;
+  font-size: 30px;
+}
+
+.vimart-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: 0;
+  padding-block: 36px;
+}
+
+.vimart-features li {
+  justify-content: center;
+}
+
+.vimart-features li + li {
+  border-left: 1px solid #dce7df;
+}
+
+#imenu {
+  padding-top: 56px;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  #navbar > ul > li > a:not(.getstarted) {
+    padding-left: 20px;
+  }
+
+  .navbar .getstarted.vimart-link {
+    margin-left: 20px;
+    padding-inline: 18px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .vimart-actions a {
+    padding-inline: 16px;
+    font-size: 15px;
+  }
+
+  .vimart-features li {
+    gap: 10px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 991px) {
+  .vimart-copy {
+    width: 100%;
+    padding: 38px 0;
+    text-align: center;
+  }
+
+  .vimart-launch, .vimart-actions {
+    justify-content: center;
+  }
+
+  .vimart-intro {
+    margin: 14px auto 22px;
+  }
+
+  .vimart-photo {
+    position: relative;
+    inset: auto;
+    height: clamp(260px, 62vw, 415px);
+  }
+
+  .vimart-photo img {
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .vimart-photo figcaption {
+    left: 5%;
+    bottom: 6%;
+    gap: 10px;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  #vimart strong {
+    font-size: 16px;
+  }
+
+  .vimart-photo i, .vimart-features i {
+    width: 42px;
+    height: 42px;
+    font-size: 23px;
+  }
+
+  .vimart-features li {
+    flex-direction: column;
+    text-align: center;
+    padding-inline: 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  .vimart-features {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-block: 26px;
+    max-width: 350px;
+  }
+
+  .vimart-features li {
+    flex-direction: row;
+    text-align: left;
+    justify-content: start;
+    gap: 16px;
+  }
+
+  .vimart-features li + li {
+    border: 0;
+  }
+}
+
+@media (max-width: 479px) {
+  #header .logo .site-name {
+    font-size: clamp(24px, 7.5vw, 30px);
+  }
+
+  .navbar-mobile .dropdown ul a {
+    white-space: normal;
+  }
+
+  .vimart-copy {
+    padding: 26px 6px;
+  }
+
+  .vimart-launch {
+    margin-bottom: 8px;
+    font-size: 12px;
+  }
+
+  #vimart-title span {
+    font-size: 66px;
+    margin-bottom: 10px;
+  }
+
+  .vimart-intro {
+    line-height: 1.55;
+  }
+
+  .vimart-actions a {
+    min-height: 46px;
+    width: min(100%, 320px);
+  }
+
+  .vimart-trial {
+    margin-top: 14px;
+    font-size: 13px;
+    text-wrap: balance;
+  }
+}
