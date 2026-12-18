@@ -48,8 +48,8 @@
     <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
     <!-- Template Main CSS File -->
-    <link href="assets/css/style.css" rel="stylesheet">
-    <link href="assets/css/vimart.css" rel="stylesheet">
+    <link href="assets/css/style.css?v=imenu2" rel="stylesheet">
+    <link href="assets/css/vimart.css?v=2" rel="stylesheet">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MD041B98MQ"></script>
@@ -393,77 +393,34 @@
         </ul>
     </section>
 
-    <!-- ======= iMenu Promo ======= -->
-    <section id="imenu" class="imenu-hero d-flex align-items-center">
-        <div class="container">
-            <div class="row gy-4 align-items-center">
-
-                <!-- Visual LEFT -->
-                <div class="col-lg-6 order-1 order-lg-1 text-center">
-                    <div class="imenu-phone-wrap">
-                        <picture>
-                            <source type="image/avif" media="(max-width: 575.98px)"
-                                srcset="assets/img/imenu-promo-m.avif">
-                            <source type="image/webp" media="(max-width: 575.98px)"
-                                srcset="assets/img/imenu-promo-m.webp">
-                            <source type="image/avif" srcset="assets/img/imenu-promo.avif">
-                            <source type="image/webp" srcset="assets/img/imenu-promo.webp">
-                            <img class="imenu-phone reveal-left" src="assets/img/imenu-promo.jpg"
-                                width="1024" height="1536" loading="lazy"
-                                alt="Khách quét mã QR đặt trên bàn để mở menu điện tử iMenu và gọi món ngay trên điện thoại">
-                        </picture>
-                    </div>
+    <section id="imenu" aria-labelledby="imenu-title">
+        <div class="container imenu-layout">
+            <div class="imenu-heading">
+                <p class="imenu-kicker"><i class="bi bi-cup-hot" aria-hidden="true"></i> Nhà hàng · Cà phê · Trà sữa</p>
+                <h2 id="imenu-title"><span>iMenu</span> Quét mã QR, gọi món tại bàn</h2>
+            </div>
+            <figure class="imenu-visual">
+                <img src="assets/img/imenu-quan.webp" width="1080" height="720" loading="lazy"
+                    alt="Chủ quán bên màn hình quản lý doanh thu iMenu tại quầy">
+                <figcaption class="imenu-order" aria-label="Minh họa phiếu gọi món">
+                    <img src="assets/img/imenu-pho.webp" width="56" height="56" loading="lazy" alt="">
+                    <span><strong>Bàn 08 · 2 tô phở bò</strong><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Đã chuyển đến bếp</span>
+                </figcaption>
+            </figure>
+            <div class="imenu-details">
+                <p class="imenu-intro">Khách mở menu điện tử và gọi món trên điện thoại. Nhân viên xác nhận đơn rồi chuyển đến bếp. Chủ quán theo dõi doanh thu theo thời gian thực.</p>
+                <div class="imenu-actions">
+                    <a href="https://menudientu.com/dang-ky" target="_blank" rel="noopener">Dùng thử miễn phí <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                    <a href="https://menudientu.com/" target="_blank" rel="noopener">Khám phá iMenu</a>
                 </div>
-
-                <!-- Content RIGHT -->
-                <div class="col-lg-6 order-2 order-lg-2">
-                    <span class="badge-chip reveal-up">Menu điện tử</span>                    
-                    <h2 class="imenu-title reveal-up d2">
-                        <span class="brand">iMenu</span> Giải pháp trọn gói cho Nhà hàng, cafe, trà sữa Việt
-                    </h2>
-                    <p class="imenu-sub reveal-up d3">
-                        Quét QR ⇒ xem menu ⇒ gọi món ⇒ thanh toán. Không chờ đợi, không sổ giấy, dữ liệu realtime.
-                    </p>
-
-                    <ul class="imenu-bullets">
-                        <li class="reveal-up d4"><i class="bx bx-qr-scan"></i> Quét QR hiện menu tức thì</li>
-                        <li class="reveal-up d5"><i class="bx bx-line-chart"></i> Báo cáo doanh thu realtime</li>
-                        <li class="reveal-up d6"><i class="bx bx-shield-quarter"></i> Lưu trữ đám mây, an toàn</li>
-                        <li class="reveal-up d7"><i class="bx bx-devices"></i> Hỗ trợ mọi thiết bị</li>
-                    </ul>
-
-                    <div class="imenu-socials mt-4">
-                        <a class="reveal-pop d9" href="https://www.facebook.com/khangthigroup" target="_blank"
-                            aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
-                        <a class="reveal-pop d10" href="https://www.youtube.com/@KhangThiGroup" target="_blank"
-                            aria-label="YouTube"><i class="bx bxl-youtube"></i></a>
-                        <a class="reveal-pop d11" href="https://www.tiktok.com/@khangthi.com" target="_blank"
-                            aria-label="TikTok"><i class="bx bxl-tiktok"></i></a>
-                        <a class="reveal-pop d12" href="https://menudientu.com/" target="_blank" aria-label="Website"><i
-                                class="bx bx-globe"></i></a>
-                    </div>
-
-                    <div class="d-flex gap-3 mt-3 flex-wrap">
-                        <a href="https://menudientu.com/dang-ky"
-                            class="btn-ghost scrollto reveal-up d8">Mở tài khoản miễn phí</a>
-                        <a href="https://zalo.me/2221031331026970972" class="btn-ghost scrollto reveal-up d8">Tư vấn
-                            trực tuyến</a>
-                        <a href="https://menudientu.com/tuyen-dung-nhan-vien-kinh-doanh" target="_blank"
-                            rel="noopener" class="btn-hire reveal-pop d9"
-                            aria-label="Tuyển dụng nhân viên kinh doanh iMenu">
-                            <i class="bx bx-user-plus"></i>
-                            <span class="btn-hire-label">Tuyển dụng</span>
-                            <span class="btn-hire-tag">HOT</span>
-                        </a>
-                    </div>
+                <p class="imenu-plan">Dùng thử gói Nâng cao 1 tháng, sau đó chuyển về gói Cơ bản miễn phí.</p>
+                <div class="imenu-links">
+                    <a href="https://zalo.me/2221031331026970972" target="_blank" rel="noopener"><i class="bi bi-chat-dots" aria-hidden="true"></i> Tư vấn qua Zalo</a>
+                    <a href="https://menudientu.com/tuyen-dung-nhan-vien-kinh-doanh" target="_blank" rel="noopener"><i class="bi bi-briefcase" aria-hidden="true"></i> Tuyển dụng iMenu</a>
                 </div>
-
             </div>
         </div>
     </section>
-    <!-- ======= /iMenu Promo ======= -->
-
-
 
     <!-- ======= Hero Section ======= -->
     <section id="hero" class="d-flex align-items-center">

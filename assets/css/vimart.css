@@ -185,10 +185,6 @@
   border-left: 1px solid #dce7df;
 }
 
-#imenu {
-  padding-top: 56px;
-}
-
 @media (min-width: 992px) and (max-width: 1199px) {
   #navbar > ul > li > a:not(.getstarted) {
     padding-left: 20px;
